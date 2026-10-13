@@ -1,13 +1,13 @@
 #requires -Version 5.1
 <#
 .SYNOPSIS
-Single Windows entry point for AgentSearch 1.0.0 RC4.
+Single Windows entry point for AgentSearch 1.0.0 RC5.
 .DESCRIPTION
 Runs the source package with Python 3.11 or newer. Setup records the package
 anchor and explicitly configured search roots. Watch runs in the foreground.
 The script always returns to its own package root and emits no protocol banners.
 .EXAMPLE
-.\AgentSearch.ps1 -Action Setup -Root 'C:\Users\jacks\PEGASUS'
+.\AgentSearch.ps1 -Action Setup -Root 'C:\Projects\my-project'
 .EXAMPLE
 .\AgentSearch.ps1 -Action Search -Query 'checkpoint'
 #>

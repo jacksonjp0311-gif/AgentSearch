@@ -6,7 +6,7 @@ import argparse,hashlib,json,os,sys,tempfile
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from agentsearch import SearchConfig,SearchEngine
-from agentsearch.pegasus import register,PRIVATE_DIRECTORIES
+from agentsearch.host import register,PRIVATE_DIRECTORIES
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--hermes-source',required=True);args=parser.parse_args()

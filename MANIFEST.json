@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "name": "AgentSearch",
-  "version": "1.0.0rc4",
-  "created_at_utc": "2026-10-09T15:32:31.181390+00:00",
-  "validation": "docs/releases/v1.0.0-rc4.md",
+  "version": "1.0.0rc5",
+  "created_at_utc": "2026-10-13T08:47:02.532891+00:00",
+  "validation": "docs/releases/v1.0.0-rc5.md",
   "native_windows_verified": true,
   "authentication": "Unsigned local integrity manifest, not publisher authentication",
   "files": {
@@ -21,15 +21,15 @@
     },
     "AGENTS.md": {
       "size": 2124,
-      "sha256": "7b02a3a70cd4e1835a489e24129ad57e79b4518df4867fa59d5b93a00ec7c817"
+      "sha256": "5cab60d30e0b5e5a51f47886235ed6fc5ed3d52bfa1c0b29d6b1d7dfc1fb0f4d"
     },
     "AgentSearch.ps1": {
       "size": 8950,
-      "sha256": "d5dd9464f009899b2f5ad75b291c9a8607c21916dfa57a26ca19eade9439d9b2"
+      "sha256": "98f8a38dd2b87110c6081d0e38d63cba331879cce9f0a8380e3c16631e7e0219"
     },
     "CHANGELOG.md": {
-      "size": 3996,
-      "sha256": "0adbf53e6951538cf90604008fd36c78e85e139b7f5b81c8582407d789c29043"
+      "size": 4763,
+      "sha256": "d163691e784fb997a637825e86681355f17ffcf740d60fa4b5e5c0f1a27b5650"
     },
     "LICENSE": {
       "size": 1075,
@@ -40,8 +40,8 @@
       "sha256": "87d595c2095e761443ec5bf59acfcf789a0943d52343bc81291370b493e68470"
     },
     "README.md": {
-      "size": 19780,
-      "sha256": "84a12cda81b440eb6c390b8424859cd0bc8f33eaec9dd45c1c650b9bfdcb261c"
+      "size": 8783,
+      "sha256": "74873069975ec91b6aaf8ff442298f16711c0d21097ef65194c9cba23e457fa4"
     },
     "THIRD_PARTY.md": {
       "size": 2597,
@@ -57,7 +57,7 @@
     },
     "agentsearch/_version.py": {
       "size": 97,
-      "sha256": "93e46a6ead2642c8df04d4615698ff30e58f876a11e7a69bfd8a8d3b2bcabc8c"
+      "sha256": "4697a0d9c1239f252b4fe6afb1ad4f3e297d09cd433e74298c962bfc07d5572f"
     },
     "agentsearch/adapter.py": {
       "size": 8830,
@@ -83,9 +83,13 @@
       "size": 510,
       "sha256": "3e136c15ef9f8fde54875409dadacc0ea6c92fa8000fc976a223daa4c4d8af79"
     },
-    "agentsearch/pegasus.py": {
-      "size": 2370,
-      "sha256": "0afc0f609c1fda3718ea7e860e8c0784f43f90ff0819da396a44009bc58b3026"
+    "agentsearch/host.py": {
+      "size": 4521,
+      "sha256": "6134cf70342ad42eeaa3c81690bac06e59d681f93d912fc7ec0bb92c1d9dc71c"
+    },
+    "agentsearch/metrics.py": {
+      "size": 5651,
+      "sha256": "d5e1dc214b6390745dcebee3cae0a522a102b4a0f9002307a600bc397193059f"
     },
     "agentsearch/protocol.py": {
       "size": 11501,
@@ -127,29 +131,25 @@
       "size": 558,
       "sha256": "ff15c5eaf3e1ff027dbc98a22e90baab76437ca17283ef63574abf19b07007b5"
     },
-    "docs/PEGASUS_INTEGRATION.md": {
-      "size": 3296,
-      "sha256": "33c0fe9d1ec3c9d5102b75a1d1a3a6a04666c4be8e133006a93a10e4d24a23cc"
+    "docs/HOST_INTEGRATION.md": {
+      "size": 3167,
+      "sha256": "56439e4652449f9db15e472587fd81ff29ad9a3a5309814f63757da49d6e2c96"
     },
     "docs/RELEASE_GATES.md": {
-      "size": 1222,
-      "sha256": "0134a153c5f33a65106505ead0b6c3a2f7e05ef0d6dac1843347087a7d2e26fb"
+      "size": 1228,
+      "sha256": "01ac27f41c3cabb172db770e5a6a7c174f25db92a377425bff32d9e44ddbb335"
     },
     "docs/RUNBOOK.md": {
       "size": 2931,
       "sha256": "b41265a447ce68093b1da7cfa182fec0939a28cda754a4eec6242da2fbc9918b"
     },
     "docs/TOPOLOGY_REVIEW.md": {
-      "size": 1429,
-      "sha256": "f30d6a7aca0a674f0cb01b07c45ec0c75346208479da9d4b1a75dbaecf1191cb"
+      "size": 1469,
+      "sha256": "51dc4b9fe961a8439a5d0fd8e0171ea99e8225cbdd69c3564d4387f93bd2d101"
     },
     "docs/WINDOWS_VALIDATION.md": {
-      "size": 2332,
-      "sha256": "db82f5b3d7011e23d22e0c125b45909d7c14604904d7d075565619e5d84d106e"
-    },
-    "docs/history/0.1.1/AGENT_INTEGRATION.md": {
-      "size": 8841,
-      "sha256": "1bcf8ff84c2e7dcf6f6a8fad89dca65a45a41cc5d1cea264afccc8f2eb717a38"
+      "size": 2328,
+      "sha256": "5a1600914f7cdf9562fd303b5083a65d169c73976a8d6657020980706aaf4b4d"
     },
     "docs/history/0.1.1/ARCHITECTURE.md": {
       "size": 9504,
@@ -167,21 +167,9 @@
       "size": 1300,
       "sha256": "eaa05c15940ac3828bc98d736f2df87b3671688ee557b7420f2d6b78f021fa85"
     },
-    "docs/history/0.1.1/README.md": {
-      "size": 16331,
-      "sha256": "ced64520cd50118cddfc84caf98a67b9ca87aaabd1578c5e8677c0782f3e7078"
-    },
-    "docs/history/0.1.1/VALIDATION_RESULTS.json": {
-      "size": 10500,
-      "sha256": "a99feed53c8b30c0cff05fde82cd5e00813b837bb53d419ce21a2cee79d2b184"
-    },
-    "docs/history/0.1.1/WINDOWS_VALIDATION.md": {
-      "size": 6260,
-      "sha256": "74b73d6f0c901bb3453d6153c2fda3ff56c3a22fce354fb1acda8b1160f89210"
-    },
-    "docs/releases/v1.0.0-rc4.md": {
-      "size": 4088,
-      "sha256": "2e54c2c9c66d6a6e78b788fcec3130b993a9fd5caaf11a940774b6fd3bd8645d"
+    "docs/releases/v1.0.0-rc5.md": {
+      "size": 2516,
+      "sha256": "043f79ed71b76451471885370097c7246d476edbcd095a41cfbbd793ea9252fb"
     },
     "docs/validation/baseline-2000.json": {
       "size": 7673,
@@ -215,10 +203,6 @@
       "size": 9424,
       "sha256": "5fd78846caf883e05229ce761e9ed68f15421bae9d372526ed93f58b2972e8c1"
     },
-    "docs/validation/soak-rc4.json": {
-      "size": 3802,
-      "sha256": "3179ca49c3381f5bb910d8afd09a8573fee25176eb13606d84149fc0ec2f62d6"
-    },
     "docs/validation/soak.json": {
       "size": 2777,
       "sha256": "aa824055ecf3f801ae2dcaa53e0b9091ec1b31cc7a82a89cdfc154bc25930bfe"
@@ -227,13 +211,9 @@
       "size": 2209,
       "sha256": "33b9fbbfffefcd4f0a9eb42b06560cb611edf553ba688b08b68bce2ce026f4cb"
     },
-    "docs/validation/stress-rc4.json": {
-      "size": 3654,
-      "sha256": "fe23de502ab904a4afaa541f3a41b476b2c2b1d64b275457bab8ab03522597ab"
-    },
-    "docs/validation/windows-rc4.json": {
-      "size": 5471,
-      "sha256": "dd914c84a50264ac7d85f99e82ad34093c905701222562c80189083f93689d7b"
+    "docs/validation/windows-rc5.json": {
+      "size": 6657,
+      "sha256": "5691ea02f5d44fb33098f1e6e22a6c0f522963dd5a094bafe07e0b2a9b9465a5"
     },
     "examples/benchmark.py": {
       "size": 11295,
@@ -272,8 +252,8 @@
       "sha256": "ef1a1634ab405f7f2a2509d038b65c93a33cc85e848050408ac50ae6dd22913d"
     },
     "examples/hermes_registration_smoke.py": {
-      "size": 2229,
-      "sha256": "6432ebd853ac8439349c64cea39783b47feb02bbe67516ad44afebf2cb064f28"
+      "size": 2226,
+      "sha256": "89f1dbabdca2d52ce410a9afd9a05cbb07be4a2965ed1881ec70030bcec142b0"
     },
     "examples/reliability_soak.py": {
       "size": 7067,
@@ -285,27 +265,27 @@
     },
     "pyproject.toml": {
       "size": 981,
-      "sha256": "8ebf4e7aed82169ca36ec3e1f20c7101c77f223e7cadb801feef007e8b205042"
+      "sha256": "b5a630c228e7eada6fc8c63848e68c4a03b231e84e0e9bac06843a36716c70b0"
     },
     "scripts/clone-and-verify.ps1": {
       "size": 707,
       "sha256": "ecf8791e87eedc447837e96d63da9e9f50668b64960379925609c93ba1abb028"
     },
     "scripts/generate_topology.py": {
-      "size": 2322,
-      "sha256": "410cdbb2b881b322ec0abfc7e856d91f86b49fe68b23e8492f0115e3a8894d16"
+      "size": 2316,
+      "sha256": "40425b1b5e8cbccccf32a8c6e5a95c1b676107336cfb2e034814340d9e29f456"
     },
     "scripts/seal_release.py": {
       "size": 1391,
-      "sha256": "43df450a87d33efd073ffe3107dcd8d5163347b0f5af36cb05a33d1f24052295"
+      "sha256": "323b73803b5425d89462685b5ceba9d127957868b30ea807b56e9f7710fc611a"
     },
     "skills/agentsearch/SKILL.md": {
-      "size": 1928,
-      "sha256": "28e1b3eb2cdb6cddb6463f2b7bdee9233272bbfe65ad65a842c5194fdc4c49bd"
+      "size": 1668,
+      "sha256": "6ecfc3fe25dccda875d1b9ecc08a35d66de1817163422ed58534c1847d5cbeb6"
     },
     "skills/agentsearch/integration.md": {
-      "size": 2716,
-      "sha256": "b3b438edfff0307bf202ac3d5892022604579fd1a8c68afc8574219b4438e772"
+      "size": 2022,
+      "sha256": "bb25e06cdd8667b7e64dd461299f97ede5fe5b310a5ad6778d1d4e0dc22147f6"
     },
     "skills/agentsearch/mcp_example.py": {
       "size": 1405,
@@ -331,17 +311,21 @@
       "size": 1679,
       "sha256": "80a340459cb7a8c41f5bd60a7c4c48c3dce9f5b0c8c245f1ccc768177d6ecccb"
     },
+    "tests/test_host.py": {
+      "size": 4888,
+      "sha256": "f2e6d5c3f31a55dbcf9e4b0f05f5ca32e1f8ac240e77e6b733888af4e320e5b2"
+    },
     "tests/test_integrity.py": {
       "size": 4508,
       "sha256": "048024d6e735ddf8f8d77cc4e28402f4f60574b33b26eb01116368cc37116e94"
     },
+    "tests/test_metrics.py": {
+      "size": 4017,
+      "sha256": "83e5ae5ddd96a1cc7909b924430af4a3179f6196e288ea9fad0d013c5239d18e"
+    },
     "tests/test_native_regressions.py": {
       "size": 4845,
       "sha256": "42f250b571e46629e87468ad86d411c8ec0d1bfe37744166faef74b293507168"
-    },
-    "tests/test_pegasus_skill.py": {
-      "size": 2538,
-      "sha256": "b6417b9fc891af7d6976b6f6e4e679cd1d35d9d5ff95f589afc1133c1550d428"
     },
     "tests/test_protocol.py": {
       "size": 11531,
@@ -368,8 +352,8 @@
       "sha256": "e1e51885ab120a7434b372ad0d64bf97f677d67ea5711c21a10616e44b00e13a"
     },
     "topology/agent-topology.json": {
-      "size": 6892,
-      "sha256": "1af37f06e911fb997f6a8271476870e8a0f87b8bd0c17d1393bc0c8cfb383b8f"
+      "size": 7421,
+      "sha256": "cb4c256d1aa43a3608b862bccd432418741e1a0a603203095e60b9b9b2eaf7c4"
     },
     "topology/architecture.mmd": {
       "size": 239,

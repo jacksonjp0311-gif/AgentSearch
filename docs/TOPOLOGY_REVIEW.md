@@ -17,7 +17,7 @@
 5. Treat source hash evidence as point-in-time; it does not make a file trusted.
 
 ## Limitations
-The JSON topology is a static import graph and a manually laid-out interface graph. It does not include dynamic calls, runtime profiling, embeddings, or an optimal geometric route. Native Windows acceptance and real Pegasus/Hermes integration are unverified.
+The JSON topology is a static import graph and a manually laid-out interface graph. It does not include dynamic calls, runtime profiling, embeddings, or an optimal geometric route. The current release records native Windows checks separately; the static map does not certify any live host or model.
 
 ## Verification
 81 tests collected; 77 passed, four Windows-only skips, in two consecutive portable runs. See test receipts bundled in `docs/validation/`.

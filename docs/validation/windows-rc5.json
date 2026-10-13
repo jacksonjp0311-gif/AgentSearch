@@ -1,0 +1,116 @@
+{
+  "schema": "agentsearch-public-validation-summary/1",
+  "version": "1.0.0rc5",
+  "phase": "Pre-seal development evidence; final sealed verification is a separate execution.",
+  "environment": {
+    "os": "Windows",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "sqlite": "3.53.1"
+  },
+  "baseline_rc4": {
+    "collected": 91,
+    "passed": 88,
+    "skipped": 3,
+    "failures": 0,
+    "errors": 0,
+    "sealed_manifest_ok": true
+  },
+  "development_suite": {
+    "collected": 101,
+    "passed": 98,
+    "skipped": 3,
+    "failures": 0,
+    "errors": 0,
+    "source_sha256": {
+      "agentsearch/__init__.py": "e673f00ac6f4d3e4a56d899a2b814a26472b945cc17ea78c3c4487a709046ac7",
+      "agentsearch/__main__.py": "9012b3cbb7b54b6d8964c422551f943e63d01dddadb340a46c088fdc988bb3a7",
+      "agentsearch/_version.py": "4697a0d9c1239f252b4fe6afb1ad4f3e297d09cd433e74298c962bfc07d5572f",
+      "agentsearch/adapter.py": "92c7b793f758f28b9cdad9cca0f3dc442c3563a6ee9fc1895b6ce078be864b73",
+      "agentsearch/cli.py": "ee65b52f93c036eec36ceae5b34765bcc28b75cc8af499d1d37e8650b1639d00",
+      "agentsearch/config.py": "374e659bbd75b8f82fa42f30409520a6e48437f733a7c34bc0ec222c3db60c0b",
+      "agentsearch/engine.py": "d1ace64a4b388b5c0e4ab1a18346ade72367549e9c7ae5df962ed430f51569eb",
+      "agentsearch/evidence.py": "02e5fe7e767e63904b6796ccc9b009f6a695d94f80a2c09e9b4a02d166271e35",
+      "agentsearch/file_identity.py": "3e136c15ef9f8fde54875409dadacc0ea6c92fa8000fc976a223daa4c4d8af79",
+      "agentsearch/host.py": "bef39b9d7961bc9e833bb340b75f3bfb767e628f4ccf9478e17cf44ffcc33894",
+      "agentsearch/metrics.py": "d5e1dc214b6390745dcebee3cae0a522a102b4a0f9002307a600bc397193059f",
+      "agentsearch/protocol.py": "d56b6962c1413ef8acd610c4028d5ae32cf633bb9674ace3dd53521b872cb8cf",
+      "agentsearch/verify.py": "922d58804daa61e8bf625e9fb156b80f3cba0d0b96b681858fbd5e47f3f77707",
+      "tests/test_engine.py": "d332cbdeaa790aac15a875764015c4747d1c7eb2bba6df74fd05ca2bfade1fb7",
+      "tests/test_evidence.py": "05d8eff5e06375947739f8c4fc3bff7516e179ba46391ba0e644f3a619aea5ec",
+      "tests/test_evidence_tool.py": "80a340459cb7a8c41f5bd60a7c4c48c3dce9f5b0c8c245f1ccc768177d6ecccb",
+      "tests/test_host.py": "e3242ec7a2f76c432b2bdc8d8796691b8524d7eea39beeecceb42a3339d22684",
+      "tests/test_integrity.py": "048024d6e735ddf8f8d77cc4e28402f4f60574b33b26eb01116368cc37116e94",
+      "tests/test_metrics.py": "83e5ae5ddd96a1cc7909b924430af4a3179f6196e288ea9fad0d013c5239d18e",
+      "tests/test_native_regressions.py": "42f250b571e46629e87468ad86d411c8ec0d1bfe37744166faef74b293507168",
+      "tests/test_protocol.py": "f3fb35f24ce737eaeecb1a20cef5532fb14a7008d71dd75e1b5cb78620263c06",
+      "tests/test_reliability.py": "c617636b742098840f77856b2071f86784fd2d7489bd0691e5b6f2fea9eb207d",
+      "tests/test_topology.py": "985db9b04484ce5a3eb2286de022153d2dfae073b454b9f28abe09e1dbca0df0",
+      "tests/test_verification.py": "cd521b3faaa897d337965ef41e486e867321caa8e5af339d170169549710a5e7",
+      "tests/test_windows_paths.py": "f5170efef92bc71e49bacaf482ace0515985b969ba3efc990d83c7881dddb354",
+      "examples/benchmark.py": "778393111201b4a3f9f8c2f07b8da2f57da2755a6a20b11fa66984c65bfb7f51",
+      "examples/build_demo.py": "4c21040c01e5972bec0cda5fe2110fe1ad94e4d4e86a8f9d68a6fceff5159ece",
+      "examples/harness_demo.py": "ef1a1634ab405f7f2a2509d038b65c93a33cc85e848050408ac50ae6dd22913d",
+      "examples/hermes_registration_smoke.py": "89f1dbabdca2d52ce410a9afd9a05cbb07be4a2965ed1881ec70030bcec142b0",
+      "examples/reliability_soak.py": "cc78ffcf97d95238adfce6f55d1ff63efc00900861ddf0585972fedf601d950e",
+      "examples/stress.py": "602936ff721a3882d974ff91a2f10e9b87f1414b4372b56169e50915286dee5b",
+      "AgentSearch.ps1": "98f8a38dd2b87110c6081d0e38d63cba331879cce9f0a8380e3c16631e7e0219",
+      "pyproject.toml": "b5a630c228e7eada6fc8c63848e68c4a03b231e84e0e9bac06843a36716c70b0"
+    }
+  },
+  "development_followup": {
+    "scope": "Final generic host argument bounds after the full developer suite",
+    "collected": 6,
+    "passed": 6,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "source_sha256": {
+      "agentsearch/host.py": "6134cf70342ad42eeaa3c81690bac06e59d681f93d912fc7ec0bb92c1d9dc71c",
+      "tests/test_host.py": "f2e6d5c3f31a55dbcf9e4b0f05f5ca32e1f8ac240e77e6b733888af4e320e5b2"
+    }
+  },
+  "skip_categories": [
+    "Two symlink tests require unavailable native privileges",
+    "One arbitrary-byte filename test is POSIX-only"
+  ],
+  "quickstart_smoke": {
+    "checks": 9,
+    "passed": true,
+    "checks_executed": [
+      "README configure demo",
+      "README index demo",
+      "README search demo",
+      "README fresh literal search",
+      "README Python skill example",
+      "MCP real subprocess initialize/list/status",
+      "Administrator index integrity",
+      "Five tools, absolute read and JSONL evidence verification",
+      "All ten retained core module bytes equal proven RC4"
+    ],
+    "unchanged_core_sha256": {
+      "agentsearch/__init__.py": "e673f00ac6f4d3e4a56d899a2b814a26472b945cc17ea78c3c4487a709046ac7",
+      "agentsearch/__main__.py": "9012b3cbb7b54b6d8964c422551f943e63d01dddadb340a46c088fdc988bb3a7",
+      "agentsearch/adapter.py": "92c7b793f758f28b9cdad9cca0f3dc442c3563a6ee9fc1895b6ce078be864b73",
+      "agentsearch/cli.py": "ee65b52f93c036eec36ceae5b34765bcc28b75cc8af499d1d37e8650b1639d00",
+      "agentsearch/config.py": "374e659bbd75b8f82fa42f30409520a6e48437f733a7c34bc0ec222c3db60c0b",
+      "agentsearch/engine.py": "d1ace64a4b388b5c0e4ab1a18346ade72367549e9c7ae5df962ed430f51569eb",
+      "agentsearch/evidence.py": "02e5fe7e767e63904b6796ccc9b009f6a695d94f80a2c09e9b4a02d166271e35",
+      "agentsearch/file_identity.py": "3e136c15ef9f8fde54875409dadacc0ea6c92fa8000fc976a223daa4c4d8af79",
+      "agentsearch/protocol.py": "d56b6962c1413ef8acd610c4028d5ae32cf633bb9674ace3dd53521b872cb8cf",
+      "agentsearch/verify.py": "922d58804daa61e8bf625e9fb156b80f3cba0d0b96b681858fbd5e47f3f77707"
+    }
+  },
+  "observed_development_issues": [
+    "Initial sandbox fixture run lacked temporary-directory permissions; native baseline passed.",
+    "Two new metrics-test connections prevented Windows cleanup; explicit close corrected the fixtures.",
+    "Demo quickstart used a missing marker; README now uses actual checkpoint_version source."
+  ],
+  "models_called": false,
+  "limitations": [
+    "No agent-task or intelligence gain established.",
+    "Historical receipt files have not been rewritten.",
+    "Inspect current-head CI for other OS/Python versions.",
+    "Sealed verification must be run after manifest generation."
+  ]
+}

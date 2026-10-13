@@ -1,7 +1,7 @@
 # Native Windows acceptance gate
 
 **RC4 update:** Native Windows, PowerShell 5.1/7, junction and extended-path
-acceptance were executed on the target computer. See [current RC4 evidence](releases/v1.0.0-rc4.md).
+acceptance were executed on the target computer. See [current evidence](releases/v1.0.0-rc5.md).
 The text below records the earlier Linux delivery's outstanding checks.
 
 **Not executed on the Linux build host.** Four native-platform tests are included: Windows path handling, parent traversal, Windows PowerShell 5.1 launch, and PowerShell 7 launch. They are skipped on non-Windows systems; a missing PowerShell executable is separately reported as a skip on Windows.
@@ -12,7 +12,7 @@ Open PowerShell in the extracted AgentSearch folder:
 
 ```powershell
 .\AgentSearch.ps1 -Action Verify -Repeat 5
-.\AgentSearch.ps1 -Action Setup -Root 'C:\Users\jacks\PEGASUS'
+.\AgentSearch.ps1 -Action Setup -Root 'C:\Projects\my-project'
 .\AgentSearch.ps1 -Action Index
 .\AgentSearch.ps1 -Action Check
 .\AgentSearch.ps1 -Action Grep -Query 'checkpoint' -Fresh

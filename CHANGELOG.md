@@ -1,12 +1,24 @@
+## 1.0.0 RC5 — generic host registration and operational metrics
+
+- Generalized project-bound registration with explicit names, private exclusions,
+  independent connections and operator-managed refresh.
+- Added opt-in bounded, content-free metrics outside the five model-facing tools.
+- Preserved the working search engine, adapter, CLI and JSONL/MCP transport bytes.
+- Replaced the pre-1.0 host-specific import with `agentsearch.host`; configure
+  custom toolset names explicitly. Standalone interfaces remain unchanged.
+- Polished README/skills, removed current distribution host-specific branding,
+  regenerated topology and sealed the release. Prior evidence remains in history.
+- See docs/releases/v1.0.0-rc5.md for actual checks and unresolved limits.
+
 ## 1.0.0 RC4 — Windows repair and reusable agent skill
 
 - Fixed false changed-file detection caused by Windows pathname/descriptor ctime differences; preserved identity, size, mtime and in-handle change checks.
 - Bounded evidence reads even when files grow after the initial size check.
 - Added explicit PowerShell Python selection, native long-path and junction tests, and portable fault-injection fixtures.
 - Added the fifth JSONL verify operation without changing existing operations.
-- Prepared a scoped, connection-per-call Pegasus/Hermes adapter and reusable skill, schemas and examples; no production installation.
+- Prepared a scoped, connection-per-call host adapter and reusable skill, schemas and examples; no production installation.
 - Regenerated topology from all modules, strengthened source/hash/import tests and sealed skill/script code.
-- Retained RC status: real model outcomes and hostile race isolation are not established. See docs/releases/v1.0.0-rc4.md.
+- Retained RC status: real model outcomes and hostile race isolation are not established. Original RC4 evidence remains in its tag and Git history.
 
 ## 1.0.0 RC3 — Topology and integration map
 
@@ -49,7 +61,7 @@ Implemented safe fuzzy pruning/caches, deterministic top-k ties, cached short-pa
 
 ## 0.1.1 — Prior presentation package
 
-Documentation and visual changes; underlying runtime remained 0.1.0. Original documents and receipts are preserved under docs/history/0.1.1. Prior concept art is archived and not a current technical specification.
+Documentation and visual changes; underlying runtime remained 0.1.0. Original documents and receipts are preserved in Git history. Prior concept art is archived and not a current technical specification.
 
 ## 0.1.0 — Portable baseline
 

@@ -25,7 +25,7 @@
       "path": "agentsearch/_version.py",
       "x": 4,
       "y": 2,
-      "sha256": "93e46a6ead2642c8df04d4615698ff30e58f876a11e7a69bfd8a8d3b2bcabc8c"
+      "sha256": "4697a0d9c1239f252b4fe6afb1ad4f3e297d09cd433e74298c962bfc07d5572f"
     },
     {
       "id": "agentsearch.adapter",
@@ -76,12 +76,20 @@
       "sha256": "3e136c15ef9f8fde54875409dadacc0ea6c92fa8000fc976a223daa4c4d8af79"
     },
     {
-      "id": "agentsearch.pegasus",
+      "id": "agentsearch.host",
       "kind": "module",
-      "path": "agentsearch/pegasus.py",
+      "path": "agentsearch/host.py",
       "x": 18,
       "y": 4,
-      "sha256": "0afc0f609c1fda3718ea7e860e8c0784f43f90ff0819da396a44009bc58b3026"
+      "sha256": "6134cf70342ad42eeaa3c81690bac06e59d681f93d912fc7ec0bb92c1d9dc71c"
+    },
+    {
+      "id": "agentsearch.metrics",
+      "kind": "module",
+      "path": "agentsearch/metrics.py",
+      "x": 20,
+      "y": 4,
+      "sha256": "d5e1dc214b6390745dcebee3cae0a522a102b4a0f9002307a600bc397193059f"
     },
     {
       "id": "agentsearch.protocol",
@@ -205,13 +213,28 @@
       "kind": "imports"
     },
     {
-      "from": "agentsearch.pegasus",
+      "from": "agentsearch.host",
       "to": "agentsearch.adapter",
       "kind": "imports"
     },
     {
-      "from": "agentsearch.pegasus",
+      "from": "agentsearch.host",
       "to": "agentsearch.engine",
+      "kind": "imports"
+    },
+    {
+      "from": "agentsearch.host",
+      "to": "agentsearch.metrics",
+      "kind": "imports"
+    },
+    {
+      "from": "agentsearch.metrics",
+      "to": "agentsearch.adapter",
+      "kind": "imports"
+    },
+    {
+      "from": "agentsearch.metrics",
+      "to": "agentsearch.config",
       "kind": "imports"
     },
     {
@@ -280,6 +303,6 @@
       "verify_evidence",
       "index_status"
     ],
-    "pegasus_adapter": "agentsearch/pegasus.py; explicit host registration only"
+    "host_adapter": "agentsearch/host.py; explicit host registration only"
   }
 }

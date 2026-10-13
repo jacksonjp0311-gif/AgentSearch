@@ -32,7 +32,7 @@ import sys
 sys.path.insert(0,str(root))
 from agentsearch.adapter import TOOL_DEFINITIONS
 obj['integration']['tools']=[t['name'] for t in TOOL_DEFINITIONS]
-obj['integration']['pegasus_adapter']='agentsearch/pegasus.py; explicit host registration only'
+obj['integration']['host_adapter']='agentsearch/host.py; explicit host registration only'
 obj['nodes']=sorted(obj['nodes'],key=lambda n:n['id'])
 obj['edges']=sorted(obj['edges'],key=lambda e:(e['from'],e['to'],e['kind']))
 path.write_text(json.dumps(obj,indent=2)+'\n',encoding='utf-8',newline='\n')

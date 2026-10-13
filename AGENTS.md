@@ -1,6 +1,6 @@
 # AgentSearch — operating rules for agents
 
-AgentSearch 1.0.0rc4 is a retrieval tool, not an autonomous actor. Preserve all five tools and never register source-file write or shell-execution operations as part of this adapter.
+AgentSearch 1.0.0rc5 is a retrieval tool, not an autonomous actor. Preserve all five tools and never register source-file write or shell-execution operations as part of this adapter.
 
 1. Read index_status before interpreting search results. Use only explicitly allowed roots.
 2. Use file_search for candidate names, content_search for literal evidence, and read_file for bounded context. All paths used as scopes/reads must be absolute.
@@ -13,7 +13,7 @@ AgentSearch 1.0.0rc4 is a retrieval tool, not an autonomous actor. Preserve all 
 
 ## Validation state
 
-Historical Linux results are retained. Current Windows evidence and remaining gates are in docs/releases/v1.0.0-rc4.md. Inspect current-head CI before claiming cross-platform success. Regenerate topology/schemas with scripts/generate_topology.py, then seal with scripts/seal_release.py. Pre-seal receipts are not sealed-release verification. Keep state and credentials untracked.
+Historical Linux results are retained. Current Windows evidence and remaining gates are in docs/releases/v1.0.0-rc5.md. Inspect current-head CI before claiming cross-platform success. Regenerate topology/schemas with scripts/generate_topology.py, then seal with scripts/seal_release.py. Pre-seal receipts are not sealed-release verification. Keep state and credentials untracked.
 
 ## Never add claims without evidence
 
